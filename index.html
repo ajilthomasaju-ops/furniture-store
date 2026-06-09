@@ -16,6 +16,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Black+Ops+One&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Saira:ital,wght@0,10０..9００;1,1００..9００&display=swap"
         rel="stylesheet">
+    <!-- aos animation cdn -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 </head>
 
@@ -48,7 +50,7 @@
             <p id="heroPara">Discover styliost and comfort furnitue]re for your living room bedroom and office</p>
             <button class="heroButton">shop now</button>
         </div>
-        <div class="heroImage">
+        <div data-aos="fade-up" data-aos-duration="3000" class="heroImage">
             <img id="furnitureimage" src="/images/Minimalist Interior Design.png" alt="no image">
         </div>
     </section>
@@ -155,10 +157,15 @@
     </section>
     <!-- footer -->
     <footer class="footer">
-        <p> &copy; May 2026 Design by Luminer Technolab,All Right Reserved.</p>
+        <p>&copy; May 2026 Design by Luminer Technolab,All Right Reserved.</p>
     </footer>
 
 
 </body>
-
+<!-- aos cdn script -->
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+ <!-- aos initialisation -->
+ <script>
+  AOS.init();
+</script>
 </html>
